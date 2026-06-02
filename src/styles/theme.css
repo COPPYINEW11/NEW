@@ -1,0 +1,93 @@
+:root {
+  /* Brand Accents */
+  --accent-primary: #4ECDC4;
+  --accent-secondary: #FF6B6B;
+  --accent-level: #A29BFE;
+  --accent-gold: #FECA57;
+
+  /* Aliases for UI controls */
+  --primary: var(--accent-primary);
+  --secondary: var(--accent-secondary);
+  --tertiary: var(--accent-level);
+
+  /* Background Layers */
+  --bg-base: #1a1a2e;
+  --bg-layer1: #16213e;
+  --bg-layer2: #0f3460;
+
+  /* Glass Surfaces */
+  --glass-default: rgba(255, 255, 255, 0.08);
+  --glass-hover: rgba(255, 255, 255, 0.13);
+  --glass-active: rgba(255, 255, 255, 0.18);
+  --glass-border: rgba(255, 255, 255, 0.15);
+  --glass-blur: 10px;
+  --glass-blur-heavy: 20px;
+
+  /* Typography Text Colors */
+  --text-primary: rgba(255, 255, 255, 0.92);
+  --text-secondary: rgba(255, 255, 255, 0.55);
+  --text-disabled: rgba(255, 255, 255, 0.25);
+
+  /* Glow Effects */
+  --glow-teal: 0 0 20px rgba(78, 205, 196, 0.35);
+  --glow-coral: 0 0 16px rgba(255, 107, 107, 0.30);
+  --glow-gold: 0 0 24px rgba(254, 202, 87, 0.40);
+
+  /* Shadows with Depth */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.2);
+  --shadow-md: 0 4px 30px rgba(0, 0, 0, 0.3);
+  --shadow-lg: 0 10px 40px rgba(0, 0, 0, 0.4);
+
+  /* Spacing Scale */
+  --spacing-xxs: 4px;
+  --spacing-xs: 8px;
+  --spacing-sm: 12px;
+  --spacing-md: 16px;
+  --spacing-lg: 20px;
+  --spacing-xl: 32px;
+
+  /* Corner Radius Scale */
+  --radius-xs: 8px;
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Transition Speeds */
+  --trans-fast: 150ms ease;
+  --trans-normal: 300ms ease-out;
+  --trans-slow: 500ms ease;
+
+  --font-family: 'Pretendard', 'Apple SD Gothic Neo', 'Noto Sans KR', 'Plus Jakarta Sans', 'Noto Sans', system-ui, -apple-system, sans-serif;
+}
+
+/* Unified Theme Colors */
+.subject-math { color: #4ECDC4; --subject-color: #4ECDC4; }
+.subject-english { color: #FF6B6B; --subject-color: #FF6B6B; }
+.subject-korean { color: #A29BFE; --subject-color: #A29BFE; }
+.subject-science { color: #6BCB77; --subject-color: #6BCB77; }
+.subject-social { color: #FECA57; --subject-color: #FECA57; }
+.subject-history { color: #fd79a8; --subject-color: #fd79a8; }
+.subject-physics { color: #00cec9; --subject-color: #00cec9; }
+.subject-chemistry { color: #e17055; --subject-color: #e17055; }
+.subject-biology { color: #55efc4; --subject-color: #55efc4; }
+.subject-info { color: #74b9ff; --subject-color: #74b9ff; }
+.subject-pe { color: #a29bfe; --subject-color: #a29bfe; }
+.subject-other { color: #b2bec3; --subject-color: #b2bec3; }
+
+/* Custom Scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
